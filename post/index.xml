@@ -5,12 +5,20 @@
     <link>https://mindinaction.github.io/post/</link>
       <atom:link href="https://mindinaction.github.io/post/index.xml" rel="self" type="application/rss+xml" />
     <description>Latest News</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Sun, 10 May 2026 00:00:00 +0000</lastBuildDate>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Fri, 30 Oct 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://mindinaction.github.io/media/icon_hub4dcace8ce2798ac95f15b515349aeea_1784_512x512_fill_lanczos_center_3.png</url>
       <title>Latest News</title>
       <link>https://mindinaction.github.io/post/</link>
     </image>
+    
+    <item>
+      <title>Lauras first paper in the lab got accepted</title>
+      <link>https://mindinaction.github.io/post/26-10-30-laurapaper/</link>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://mindinaction.github.io/post/26-10-30-laurapaper/</guid>
+      <description>&lt;p&gt;We are very happy to announce that Laura has published her first PhD paper, &amp;ldquo;The spatial specificity and recovery from visual adaptation in causality perception,&amp;rdquo; in Cognition.&lt;/p&gt;</description>
+    </item>
     
     <item>
       <title>New preprint on whether saccadic selection in memory spreads across objects</title>
